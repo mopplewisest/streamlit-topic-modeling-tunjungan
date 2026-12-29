@@ -23,6 +23,7 @@ from src.bertopic_pipeline import (
 )
 from src.lda_pipeline import load_lda_bundle, predict_lda, save_lda_bundle, train_lda
 from src.preprocessing import SCENARIO_OPTIONS, combine_raw_fields, preprocess_batch
+from src.scopus_page import render_scopus_directory_page
 from src.utils import (
     dataframe_to_csv_bytes,
     dataframe_to_excel_bytes,
@@ -593,7 +594,7 @@ def render_training_tab(version_key: str) -> None:
                 st.rerun()
 
 
-def main() -> None:
+def render_topic_modeling_page() -> None:
     st.title("🏙️ Topic Modeling Tunjungan Romansa — LDA & BERTopic")
     st.caption(
         "Kategorisasi data teks baru ke kluster topik hasil riset — mendukung perbandingan "
@@ -625,6 +626,17 @@ def main() -> None:
         "🔒 **Catatan Privasi:** Data teks atau file yang Anda masukkan hanya diproses "
         "sementara di memori (RAM) untuk keperluan kategorisasi topik dan tidak disimpan di server."
     )
+
+
+def main() -> None:
+    pg = st.navigation(
+        [
+            st.Page(render_topic_modeling_page, title="Topic Modeling (LDA & BERTopic)", icon="🏙️", default=True),
+            st.Page(render_scopus_directory_page, title="Jurnal & Conference Scopus", icon="📚"),
+        ],
+        position="top",
+    )
+    pg.run()
 
 
 if __name__ == "__main__":
