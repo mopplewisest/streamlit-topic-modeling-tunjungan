@@ -1,0 +1,292 @@
+{
+  "model_type": "BERTopic",
+  "scenario": "lemmatization",
+  "nr_topics": 7,
+  "min_topic_size": 5,
+  "topn_words": 20,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_docs": 339,
+  "num_topics": 6,
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "outlier_ratio": 0.2949852507374631,
+  "coherence": 0.4689571832888347,
+  "diversity": 0.7666666666666667,
+  "topic_counts": {
+    "0": 118,
+    "1": 81,
+    "2": 18,
+    "3": 8,
+    "4": 8,
+    "5": 6
+  },
+  "topics": {
+    "0": [
+      {
+        "word": "toko",
+        "score": 0.08746230498970028
+      },
+      {
+        "word": "wanita",
+        "score": 0.07019872425372908
+      },
+      {
+        "word": "hitam",
+        "score": 0.06866404608436796
+      },
+      {
+        "word": "warna",
+        "score": 0.06368245267109739
+      },
+      {
+        "word": "kopi",
+        "score": 0.05493730714272976
+      },
+      {
+        "word": "pakai",
+        "score": 0.05466845465136557
+      },
+      {
+        "word": "kena",
+        "score": 0.04971741795241846
+      },
+      {
+        "word": "merah",
+        "score": 0.04555917414596577
+      },
+      {
+        "word": "bangun",
+        "score": 0.042870786508771984
+      },
+      {
+        "word": "putih",
+        "score": 0.04282197804209146
+      }
+    ],
+    "1": [
+      {
+        "word": "jalan",
+        "score": 0.14642144425564232
+      },
+      {
+        "word": "lampu",
+        "score": 0.07858922270950462
+      },
+      {
+        "word": "malam",
+        "score": 0.06550985121167116
+      },
+      {
+        "word": "pohon",
+        "score": 0.06065998609738797
+      },
+      {
+        "word": "indah",
+        "score": 0.05253642674893848
+      },
+      {
+        "word": "ramai",
+        "score": 0.050921094458784615
+      },
+      {
+        "word": "gedung",
+        "score": 0.049060698368750516
+      },
+      {
+        "word": "orang",
+        "score": 0.046607485924134405
+      },
+      {
+        "word": "raya",
+        "score": 0.04512549747832057
+      },
+      {
+        "word": "samping",
+        "score": 0.04332347236839681
+      }
+    ],
+    "2": [
+      {
+        "word": "foto",
+        "score": 0.2830442009349903
+      },
+      {
+        "word": "pose",
+        "score": 0.09261080470061904
+      },
+      {
+        "word": "booth",
+        "score": 0.08455797285362283
+      },
+      {
+        "word": "restoran",
+        "score": 0.07095998135394493
+      },
+      {
+        "word": "teks",
+        "score": 0.06348868013181752
+      },
+      {
+        "word": "orang",
+        "score": 0.06242231337854296
+      },
+      {
+        "word": "photobox",
+        "score": 0.05769062318272425
+      },
+      {
+        "word": "gambar",
+        "score": 0.05454509599606254
+      },
+      {
+        "word": "billboard",
+        "score": 0.0479941828860619
+      },
+      {
+        "word": "wanita",
+        "score": 0.04655557214856524
+      }
+    ],
+    "3": [
+      {
+        "word": "logo",
+        "score": 0.21756660046813583
+      },
+      {
+        "word": "teks",
+        "score": 0.09303711317860396
+      },
+      {
+        "word": "toko",
+        "score": 0.08293702864156287
+      },
+      {
+        "word": "warna",
+        "score": 0.0741538515244122
+      },
+      {
+        "word": "pintu",
+        "score": 0.06434107736056932
+      },
+      {
+        "word": "twibbonize",
+        "score": 0.06297983197808592
+      },
+      {
+        "word": "merah",
+        "score": 0.06210280976467681
+      },
+      {
+        "word": "pakai",
+        "score": 0.060334175884388136
+      },
+      {
+        "word": "wanita",
+        "score": 0.059540180091148316
+      },
+      {
+        "word": "putih",
+        "score": 0.0594329748201137
+      }
+    ],
+    "4": [
+      {
+        "word": "coffee",
+        "score": 0.22559528615174762
+      },
+      {
+        "word": "service",
+        "score": 0.18424986915603
+      },
+      {
+        "word": "loske",
+        "score": 0.18424986915603
+      },
+      {
+        "word": "toko",
+        "score": 0.154537940805485
+      },
+      {
+        "word": "tanda",
+        "score": 0.13590441203506745
+      },
+      {
+        "word": "kopi",
+        "score": 0.1157640408468242
+      },
+      {
+        "word": "nama",
+        "score": 0.09513308842454721
+      },
+      {
+        "word": "gambar",
+        "score": 0.09165347208924773
+      },
+      {
+        "word": "acara",
+        "score": 0.0751984287172492
+      },
+      {
+        "word": "papan",
+        "score": 0.07265863616113231
+      }
+    ],
+    "5": [
+      {
+        "word": "motor",
+        "score": 0.28620099402599386
+      },
+      {
+        "word": "bicara",
+        "score": 0.10856776409071864
+      },
+      {
+        "word": "sepeda",
+        "score": 0.10614167759018257
+      },
+      {
+        "word": "sogo",
+        "score": 0.0999189238533099
+      },
+      {
+        "word": "pohon",
+        "score": 0.07849107302256703
+      },
+      {
+        "word": "wanita",
+        "score": 0.07049009826883076
+      },
+      {
+        "word": "duduk",
+        "score": 0.06199067894531083
+      },
+      {
+        "word": "hampung",
+        "score": 0.06189058594400029
+      },
+      {
+        "word": "ah",
+        "score": 0.06189058594400029
+      },
+      {
+        "word": "aktiv",
+        "score": 0.06189058594400029
+      }
+    ]
+  },
+  "custom_labels": {
+    "0": "Topik 0: toko, wanita, hitam",
+    "1": "Topik 1: jalan, lampu, malam",
+    "2": "Topik 2: foto, pose, booth",
+    "3": "Topik 3: logo, teks, toko",
+    "4": "Topik 4: coffee, service, loske",
+    "5": "Topik 5: motor, bicara, sepeda"
+  },
+  "trained_at": "2026-12-29T15:20:37.475471+00:00"
+}

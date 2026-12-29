@@ -1,0 +1,292 @@
+{
+  "model_type": "BERTopic",
+  "scenario": "lemmatization",
+  "nr_topics": 7,
+  "min_topic_size": 5,
+  "topn_words": 20,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_docs": 1231,
+  "num_topics": 6,
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "outlier_ratio": 0.37205523964256704,
+  "coherence": 0.5739219509377333,
+  "diversity": 0.65,
+  "topic_counts": {
+    "0": 300,
+    "1": 250,
+    "2": 137,
+    "3": 48,
+    "4": 32,
+    "5": 6
+  },
+  "topics": {
+    "0": [
+      {
+        "word": "tunjung",
+        "score": 0.061927467128292175
+      },
+      {
+        "word": "hotel",
+        "score": 0.052032030243033836
+      },
+      {
+        "word": "toko",
+        "score": 0.05027352133863233
+      },
+      {
+        "word": "surabaya",
+        "score": 0.04896528728868723
+      },
+      {
+        "word": "jalan",
+        "score": 0.04838651579832167
+      },
+      {
+        "word": "perempuan",
+        "score": 0.03731442147075658
+      },
+      {
+        "word": "pakai",
+        "score": 0.03552775790376919
+      },
+      {
+        "word": "gambar",
+        "score": 0.03409409642413217
+      },
+      {
+        "word": "warna",
+        "score": 0.03366002400958601
+      },
+      {
+        "word": "halal",
+        "score": 0.03261041060654222
+      }
+    ],
+    "1": [
+      {
+        "word": "parkir",
+        "score": 0.03646706800051987
+      },
+      {
+        "word": "tunjung",
+        "score": 0.030171310347137985
+      },
+      {
+        "word": "surabaya",
+        "score": 0.027686555620509423
+      },
+      {
+        "word": "jalan",
+        "score": 0.027106228040756436
+      },
+      {
+        "word": "ya",
+        "score": 0.026728001095355797
+      },
+      {
+        "word": "banget",
+        "score": 0.02536364865919349
+      },
+      {
+        "word": "gak",
+        "score": 0.02097776807449296
+      },
+      {
+        "word": "min",
+        "score": 0.018804280922414544
+      },
+      {
+        "word": "nya",
+        "score": 0.018138445513749737
+      },
+      {
+        "word": "ae",
+        "score": 0.017723469713099134
+      }
+    ],
+    "2": [
+      {
+        "word": "foto",
+        "score": 0.0706379970603654
+      },
+      {
+        "word": "jalan",
+        "score": 0.039859895318632814
+      },
+      {
+        "word": "pakai",
+        "score": 0.03654277658145345
+      },
+      {
+        "word": "tunjung",
+        "score": 0.03612460458208845
+      },
+      {
+        "word": "streetphotography",
+        "score": 0.030100709280897656
+      },
+      {
+        "word": "surabaya",
+        "score": 0.029084350219376696
+      },
+      {
+        "word": "slide",
+        "score": 0.027849866181094442
+      },
+      {
+        "word": "warna",
+        "score": 0.02687008791696847
+      },
+      {
+        "word": "gambar",
+        "score": 0.02506187778561844
+      },
+      {
+        "word": "hijab",
+        "score": 0.023971434183669656
+      }
+    ],
+    "3": [
+      {
+        "word": "cfd",
+        "score": 0.41289135089579687
+      },
+      {
+        "word": "tunjung",
+        "score": 0.14711620559519006
+      },
+      {
+        "word": "surabaya",
+        "score": 0.08277216177693415
+      },
+      {
+        "word": "jalan",
+        "score": 0.06493121928987187
+      },
+      {
+        "word": "cfdsurabaya",
+        "score": 0.04461316975386648
+      },
+      {
+        "word": "cfdtunjungan",
+        "score": 0.042970489216515494
+      },
+      {
+        "word": "min",
+        "score": 0.040769685215857915
+      },
+      {
+        "word": "olahraga",
+        "score": 0.03907757572997516
+      },
+      {
+        "word": "belah",
+        "score": 0.03814778100472838
+      },
+      {
+        "word": "ya",
+        "score": 0.03781854638351811
+      }
+    ],
+    "4": [
+      {
+        "word": "jalantunjungansurabaya",
+        "score": 0.3285572431061234
+      },
+      {
+        "word": "exploresurabaya",
+        "score": 0.21503601876332187
+      },
+      {
+        "word": "surabaya",
+        "score": 0.1719005955761541
+      },
+      {
+        "word": "tokobaranglucu",
+        "score": 0.15618451683234089
+      },
+      {
+        "word": "bagcharm",
+        "score": 0.15459922440844132
+      },
+      {
+        "word": "mlakumlakunangtunjungan",
+        "score": 0.14235300623098815
+      },
+      {
+        "word": "tunjungansurabaya",
+        "score": 0.11640931085560126
+      },
+      {
+        "word": "aksesoriswanita",
+        "score": 0.11278346604713231
+      },
+      {
+        "word": "jalantunjungan",
+        "score": 0.11186272040278195
+      },
+      {
+        "word": "fyp",
+        "score": 0.10303617527200892
+      }
+    ],
+    "5": [
+      {
+        "word": "jalantunjungansurabaya",
+        "score": 0.2669272509209996
+      },
+      {
+        "word": "mlakumlakunangtunjungan",
+        "score": 0.22166396684539583
+      },
+      {
+        "word": "crayoncase",
+        "score": 0.17461478633343155
+      },
+      {
+        "word": "fyp",
+        "score": 0.16044204435212817
+      },
+      {
+        "word": "video",
+        "score": 0.157362114456165
+      },
+      {
+        "word": "kontenlucu",
+        "score": 0.1571646121731572
+      },
+      {
+        "word": "kontenviral",
+        "score": 0.1571646121731572
+      },
+      {
+        "word": "aksesoriswanita",
+        "score": 0.14049597484728482
+      },
+      {
+        "word": "tokobaranglucu",
+        "score": 0.13897234558959315
+      },
+      {
+        "word": "surabaya",
+        "score": 0.1338368922700057
+      }
+    ]
+  },
+  "custom_labels": {
+    "0": "Topik 0: tunjung, hotel, toko",
+    "1": "Topik 1: parkir, tunjung, surabaya",
+    "2": "Topik 2: foto, jalan, pakai",
+    "3": "Topik 3: cfd, tunjung, surabaya",
+    "4": "Topik 4: jalantunjungansurabaya, exploresurabaya, surabaya",
+    "5": "Topik 5: jalantunjungansurabaya, mlakumlakunangtunjungan, crayoncase"
+  },
+  "trained_at": "2026-12-29T10:46:22.663985+00:00"
+}

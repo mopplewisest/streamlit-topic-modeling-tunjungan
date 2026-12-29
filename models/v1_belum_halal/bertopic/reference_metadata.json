@@ -1,0 +1,413 @@
+{
+  "model_type": "BERTopic-Reference",
+  "source_file": "_tmp_v1_ref.xlsx",
+  "scenario": "lemmatization",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_topics": 9,
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "coherence": 0.5298,
+  "diversity": 0.6556,
+  "outlier_ratio": 0.3889,
+  "topics": {
+    "0": [
+      {
+        "word": "tunjung",
+        "score": 1.0
+      },
+      {
+        "word": "surabaya",
+        "score": 0.9
+      },
+      {
+        "word": "hotel",
+        "score": 0.8
+      },
+      {
+        "word": "tunjungansurabaya",
+        "score": 0.7
+      },
+      {
+        "word": "gedung",
+        "score": 0.6
+      },
+      {
+        "word": "indah",
+        "score": 0.5
+      },
+      {
+        "word": "bangun",
+        "score": 0.4
+      },
+      {
+        "word": "exploresurabaya",
+        "score": 0.3
+      },
+      {
+        "word": "malam",
+        "score": 0.2
+      },
+      {
+        "word": "lampu",
+        "score": 0.1
+      }
+    ],
+    "1": [
+      {
+        "word": "surabaya",
+        "score": 1.0
+      },
+      {
+        "word": "ya",
+        "score": 0.9
+      },
+      {
+        "word": "kak",
+        "score": 0.8
+      },
+      {
+        "word": "min",
+        "score": 0.7
+      },
+      {
+        "word": "nya",
+        "score": 0.6
+      },
+      {
+        "word": "gak",
+        "score": 0.5
+      },
+      {
+        "word": "tp",
+        "score": 0.4
+      },
+      {
+        "word": "ma",
+        "score": 0.3
+      },
+      {
+        "word": "banget",
+        "score": 0.2
+      },
+      {
+        "word": "yg",
+        "score": 0.1
+      }
+    ],
+    "2": [
+      {
+        "word": "wanita",
+        "score": 1.0
+      },
+      {
+        "word": "pakai",
+        "score": 0.9
+      },
+      {
+        "word": "hitam",
+        "score": 0.8
+      },
+      {
+        "word": "pria",
+        "score": 0.7
+      },
+      {
+        "word": "lampu",
+        "score": 0.6
+      },
+      {
+        "word": "putih",
+        "score": 0.5
+      },
+      {
+        "word": "tunjung",
+        "score": 0.4
+      },
+      {
+        "word": "depan",
+        "score": 0.3
+      },
+      {
+        "word": "orang",
+        "score": 0.2
+      },
+      {
+        "word": "belakang",
+        "score": 0.1
+      }
+    ],
+    "3": [
+      {
+        "word": "toko",
+        "score": 1.0
+      },
+      {
+        "word": "djawa",
+        "score": 0.9
+      },
+      {
+        "word": "kopi",
+        "score": 0.8
+      },
+      {
+        "word": "hitam",
+        "score": 0.7
+      },
+      {
+        "word": "kena",
+        "score": 0.6
+      },
+      {
+        "word": "warna",
+        "score": 0.5
+      },
+      {
+        "word": "wanita",
+        "score": 0.4
+      },
+      {
+        "word": "merah",
+        "score": 0.3
+      },
+      {
+        "word": "nama",
+        "score": 0.2
+      },
+      {
+        "word": "putih",
+        "score": 0.1
+      }
+    ],
+    "4": [
+      {
+        "word": "warna",
+        "score": 1.0
+      },
+      {
+        "word": "toko",
+        "score": 0.9
+      },
+      {
+        "word": "pakai",
+        "score": 0.8
+      },
+      {
+        "word": "hitam",
+        "score": 0.7
+      },
+      {
+        "word": "wanita",
+        "score": 0.6
+      },
+      {
+        "word": "lfl",
+        "score": 0.5
+      },
+      {
+        "word": "fff",
+        "score": 0.4
+      },
+      {
+        "word": "celana",
+        "score": 0.3
+      },
+      {
+        "word": "diri",
+        "score": 0.2
+      },
+      {
+        "word": "tunjungansurabaya",
+        "score": 0.1
+      }
+    ],
+    "5": [
+      {
+        "word": "surabaya",
+        "score": 1.0
+      },
+      {
+        "word": "tunjung",
+        "score": 0.9
+      },
+      {
+        "word": "kak",
+        "score": 0.8
+      },
+      {
+        "word": "yg",
+        "score": 0.7
+      },
+      {
+        "word": "toko",
+        "score": 0.6
+      },
+      {
+        "word": "donut",
+        "score": 0.5
+      },
+      {
+        "word": "nya",
+        "score": 0.4
+      },
+      {
+        "word": "bungkus",
+        "score": 0.3
+      },
+      {
+        "word": "kalo",
+        "score": 0.2
+      },
+      {
+        "word": "malang",
+        "score": 0.1
+      }
+    ],
+    "6": [
+      {
+        "word": "banget",
+        "score": 1.0
+      },
+      {
+        "word": "foto",
+        "score": 0.9
+      },
+      {
+        "word": "ya",
+        "score": 0.8
+      },
+      {
+        "word": "surabaya",
+        "score": 0.7
+      },
+      {
+        "word": "tunjung",
+        "score": 0.6
+      },
+      {
+        "word": "nya",
+        "score": 0.5
+      },
+      {
+        "word": "kak",
+        "score": 0.4
+      },
+      {
+        "word": "lucuuu",
+        "score": 0.3
+      },
+      {
+        "word": "keren",
+        "score": 0.2
+      },
+      {
+        "word": "buka",
+        "score": 0.1
+      }
+    ],
+    "7": [
+      {
+        "word": "cantik",
+        "score": 1.0
+      },
+      {
+        "word": "kak",
+        "score": 0.9
+      },
+      {
+        "word": "spill",
+        "score": 0.8
+      },
+      {
+        "word": "banget",
+        "score": 0.7
+      },
+      {
+        "word": "hijab",
+        "score": 0.6
+      },
+      {
+        "word": "celana",
+        "score": 0.5
+      },
+      {
+        "word": "ka",
+        "score": 0.4
+      },
+      {
+        "word": "nya",
+        "score": 0.3
+      },
+      {
+        "word": "masyaallah",
+        "score": 0.2
+      },
+      {
+        "word": "pakai",
+        "score": 0.1
+      }
+    ],
+    "8": [
+      {
+        "word": "parkir",
+        "score": 1.0
+      },
+      {
+        "word": "layan",
+        "score": 0.9
+      },
+      {
+        "word": "valet",
+        "score": 0.8
+      },
+      {
+        "word": "dishub",
+        "score": 0.7
+      },
+      {
+        "word": "tunjung",
+        "score": 0.6
+      },
+      {
+        "word": "dishubsurabaya",
+        "score": 0.5
+      },
+      {
+        "word": "surabaya",
+        "score": 0.4
+      },
+      {
+        "word": "kendara",
+        "score": 0.3
+      },
+      {
+        "word": "kawasan",
+        "score": 0.2
+      },
+      {
+        "word": "unjung",
+        "score": 0.1
+      }
+    ]
+  },
+  "custom_labels": {
+    "0": "Topik 0: tunjung, surabaya, hotel",
+    "1": "Topik 1: surabaya, ya, kak",
+    "2": "Topik 2: wanita, pakai, hitam",
+    "3": "Topik 3: toko, djawa, kopi",
+    "4": "Topik 4: warna, toko, pakai",
+    "5": "Topik 5: surabaya, tunjung, kak",
+    "6": "Topik 6: banget, foto, ya",
+    "7": "Topik 7: cantik, kak, spill",
+    "8": "Topik 8: parkir, layan, valet"
+  },
+  "created_at": "2026-12-29T15:20:38.236292+00:00"
+}

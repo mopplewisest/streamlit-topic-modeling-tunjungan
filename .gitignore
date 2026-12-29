@@ -1,0 +1,11 @@
+# Folder khusus semua file besar / mentah / environment lokal yang tidak di-push ke GitHub
+folder-khusus-gitignore/
+papernya/
+
+# Safety net untuk cache Python & editor
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,281 @@
+{
+  "model_type": "BERTopic-Reference",
+  "source_file": "bertopic_top_words_scenario_3_topics_7.xlsx",
+  "scenario": "lemmatization",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_topics": 6,
+  "topic_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "coherence": 0.5671,
+  "diversity": 0.7,
+  "outlier_ratio": 0.2662,
+  "topics": {
+    "0": [
+      {
+        "word": "toko",
+        "score": 1.0
+      },
+      {
+        "word": "perempuan",
+        "score": 0.9
+      },
+      {
+        "word": "pakai",
+        "score": 0.8
+      },
+      {
+        "word": "jalan",
+        "score": 0.7
+      },
+      {
+        "word": "tunjung",
+        "score": 0.6
+      },
+      {
+        "word": "logo",
+        "score": 0.5
+      },
+      {
+        "word": "halal",
+        "score": 0.4
+      },
+      {
+        "word": "gambar",
+        "score": 0.3
+      },
+      {
+        "word": "warna",
+        "score": 0.2
+      },
+      {
+        "word": "hijab",
+        "score": 0.1
+      }
+    ],
+    "1": [
+      {
+        "word": "parkir",
+        "score": 1.0
+      },
+      {
+        "word": "surabaya",
+        "score": 0.9
+      },
+      {
+        "word": "tunjung",
+        "score": 0.8
+      },
+      {
+        "word": "jalan",
+        "score": 0.7
+      },
+      {
+        "word": "gak",
+        "score": 0.6
+      },
+      {
+        "word": "ya",
+        "score": 0.5
+      },
+      {
+        "word": "min",
+        "score": 0.4
+      },
+      {
+        "word": "banget",
+        "score": 0.3
+      },
+      {
+        "word": "ae",
+        "score": 0.2
+      },
+      {
+        "word": "kota",
+        "score": 0.1
+      }
+    ],
+    "2": [
+      {
+        "word": "foto",
+        "score": 1.0
+      },
+      {
+        "word": "jalan",
+        "score": 0.9
+      },
+      {
+        "word": "tunjung",
+        "score": 0.8
+      },
+      {
+        "word": "surabaya",
+        "score": 0.7
+      },
+      {
+        "word": "pakai",
+        "score": 0.6
+      },
+      {
+        "word": "gambar",
+        "score": 0.5
+      },
+      {
+        "word": "warna",
+        "score": 0.4
+      },
+      {
+        "word": "streetphotography",
+        "score": 0.3
+      },
+      {
+        "word": "hijab",
+        "score": 0.2
+      },
+      {
+        "word": "perempuan",
+        "score": 0.1
+      }
+    ],
+    "3": [
+      {
+        "word": "cfd",
+        "score": 1.0
+      },
+      {
+        "word": "tunjung",
+        "score": 0.9
+      },
+      {
+        "word": "surabaya",
+        "score": 0.8
+      },
+      {
+        "word": "jalan",
+        "score": 0.7
+      },
+      {
+        "word": "cfdsurabaya",
+        "score": 0.6
+      },
+      {
+        "word": "cfdtunjungan",
+        "score": 0.5
+      },
+      {
+        "word": "ya",
+        "score": 0.4
+      },
+      {
+        "word": "rek",
+        "score": 0.3
+      },
+      {
+        "word": "olahraga",
+        "score": 0.2
+      },
+      {
+        "word": "belah",
+        "score": 0.1
+      }
+    ],
+    "4": [
+      {
+        "word": "jalantunjungansurabaya",
+        "score": 1.0
+      },
+      {
+        "word": "exploresurabaya",
+        "score": 0.9
+      },
+      {
+        "word": "surabaya",
+        "score": 0.8
+      },
+      {
+        "word": "bagcharm",
+        "score": 0.7
+      },
+      {
+        "word": "mlakumlakunangtunjungan",
+        "score": 0.6
+      },
+      {
+        "word": "tokobaranglucu",
+        "score": 0.5
+      },
+      {
+        "word": "tunjungansurabaya",
+        "score": 0.4
+      },
+      {
+        "word": "aksesoriswanita",
+        "score": 0.3
+      },
+      {
+        "word": "jalantunjungan",
+        "score": 0.2
+      },
+      {
+        "word": "fyp",
+        "score": 0.1
+      }
+    ],
+    "5": [
+      {
+        "word": "lari",
+        "score": 1.0
+      },
+      {
+        "word": "km",
+        "score": 0.9
+      },
+      {
+        "word": "menit",
+        "score": 0.8
+      },
+      {
+        "word": "pakai",
+        "score": 0.7
+      },
+      {
+        "word": "ma",
+        "score": 0.6
+      },
+      {
+        "word": "run",
+        "score": 0.5
+      },
+      {
+        "word": "jalan",
+        "score": 0.4
+      },
+      {
+        "word": "olahraga",
+        "score": 0.3
+      },
+      {
+        "word": "runnercyclist",
+        "score": 0.2
+      },
+      {
+        "word": "cito",
+        "score": 0.1
+      }
+    ]
+  },
+  "custom_labels": {
+    "0": "Toko, Pengunjung Berhijab & Halal",
+    "1": "Parkir & Akses Kawasan Tunjungan",
+    "2": "Street Photography & Spot Foto",
+    "3": "Car Free Day (CFD) Tunjungan",
+    "4": "Belanja Aksesoris & Explore Tunjungan",
+    "5": "Komunitas Lari & Olahraga"
+  },
+  "created_at": "2026-12-29T10:46:22.797411+00:00"
+}

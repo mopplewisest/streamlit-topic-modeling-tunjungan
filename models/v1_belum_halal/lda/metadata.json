@@ -1,0 +1,285 @@
+{
+  "model_type": "LDA",
+  "scenario": "document_no_stopwords",
+  "k": 3,
+  "min_df": 3,
+  "max_df": 0.5,
+  "topn_words": 20,
+  "num_docs": 339,
+  "vocab_size": 332,
+  "coherence": 0.48544112659219946,
+  "diversity": 0.85,
+  "topic_counts": {
+    "0": 136,
+    "1": 123,
+    "2": 80
+  },
+  "topics": {
+    "0": [
+      {
+        "word": "jalan",
+        "score": 286.8587643602546
+      },
+      {
+        "word": "lampu",
+        "score": 155.87937905836742
+      },
+      {
+        "word": "pohon",
+        "score": 149.4071931224545
+      },
+      {
+        "word": "gedung",
+        "score": 124.36346944316838
+      },
+      {
+        "word": "bangunan",
+        "score": 92.91821168898278
+      },
+      {
+        "word": "malam",
+        "score": 83.11396726265241
+      },
+      {
+        "word": "berjalan",
+        "score": 78.30664920495904
+      },
+      {
+        "word": "orang",
+        "score": 68.13436719452922
+      },
+      {
+        "word": "pemandangan",
+        "score": 67.43043361667048
+      },
+      {
+        "word": "taman",
+        "score": 62.91784932524455
+      },
+      {
+        "word": "berwarna",
+        "score": 62.568929987531476
+      },
+      {
+        "word": "raya",
+        "score": 60.72259179096385
+      },
+      {
+        "word": "samping",
+        "score": 55.29757544766728
+      },
+      {
+        "word": "bergerak",
+        "score": 54.41046474103114
+      },
+      {
+        "word": "kota",
+        "score": 54.278603319268626
+      },
+      {
+        "word": "ramai",
+        "score": 53.71539568349936
+      },
+      {
+        "word": "tanda",
+        "score": 53.680980515696874
+      },
+      {
+        "word": "indah",
+        "score": 52.27268699875184
+      },
+      {
+        "word": "menambah",
+        "score": 49.14376417563767
+      },
+      {
+        "word": "hijau",
+        "score": 47.96009647680235
+      }
+    ],
+    "1": [
+      {
+        "word": "hitam",
+        "score": 167.0529804582314
+      },
+      {
+        "word": "berwarna",
+        "score": 150.19330148515238
+      },
+      {
+        "word": "memakai",
+        "score": 138.28422591060735
+      },
+      {
+        "word": "putih",
+        "score": 124.17894337295809
+      },
+      {
+        "word": "baju",
+        "score": 95.64006776043257
+      },
+      {
+        "word": "mengenakan",
+        "score": 83.33385563910123
+      },
+      {
+        "word": "belakangnya",
+        "score": 77.72014477025871
+      },
+      {
+        "word": "celana",
+        "score": 77.27497264643115
+      },
+      {
+        "word": "pria",
+        "score": 60.21320391954108
+      },
+      {
+        "word": "berdiri",
+        "score": 59.6757415470482
+      },
+      {
+        "word": "hijab",
+        "score": 58.6183983377102
+      },
+      {
+        "word": "tas",
+        "score": 53.73515971092902
+      },
+      {
+        "word": "meja",
+        "score": 49.3979675507722
+      },
+      {
+        "word": "merah",
+        "score": 47.938274968147404
+      },
+      {
+        "word": "coklat",
+        "score": 45.82601693548914
+      },
+      {
+        "word": "depannya",
+        "score": 42.916750124019096
+      },
+      {
+        "word": "pakaian",
+        "score": 42.90105271572324
+      },
+      {
+        "word": "orang",
+        "score": 39.77427459135363
+      },
+      {
+        "word": "lampu",
+        "score": 39.765827501900574
+      },
+      {
+        "word": "sepatu",
+        "score": 39.280165205035374
+      }
+    ],
+    "2": [
+      {
+        "word": "toko",
+        "score": 274.18216267968677
+      },
+      {
+        "word": "kopi",
+        "score": 78.29852947231356
+      },
+      {
+        "word": "papan",
+        "score": 76.454673746747
+      },
+      {
+        "word": "foto",
+        "score": 65.17318596733507
+      },
+      {
+        "word": "nama",
+        "score": 63.735656743086246
+      },
+      {
+        "word": "memiliki",
+        "score": 56.644201718170955
+      },
+      {
+        "word": "merah",
+        "score": 53.85120861150639
+      },
+      {
+        "word": "tunjungan",
+        "score": 52.41765483935801
+      },
+      {
+        "word": "djawa",
+        "score": 44.31463426230299
+      },
+      {
+        "word": "restoran",
+        "score": 41.16744138175268
+      },
+      {
+        "word": "tanda",
+        "score": 39.647490507980535
+      },
+      {
+        "word": "warna",
+        "score": 38.873362376565034
+      },
+      {
+        "word": "orang",
+        "score": 36.09135821411528
+      },
+      {
+        "word": "berdiri",
+        "score": 30.674870286814933
+      },
+      {
+        "word": "bernama",
+        "score": 30.28961057708421
+      },
+      {
+        "word": "desain",
+        "score": 29.88429576393717
+      },
+      {
+        "word": "teks",
+        "score": 29.30651347659366
+      },
+      {
+        "word": "berwarna",
+        "score": 28.237768527314316
+      },
+      {
+        "word": "makanan",
+        "score": 26.886506127646307
+      },
+      {
+        "word": "depannya",
+        "score": 24.898913409844123
+      }
+    ]
+  },
+  "custom_labels": {
+    "0": "Topik 0: jalan, lampu, pohon",
+    "1": "Visual Toko, Hijab & Logo Halal",
+    "2": "Topik 2: toko, kopi, papan"
+  },
+  "pca_coords": {
+    "0": [
+      -0.08758632572808484,
+      0.07822670610934375
+    ],
+    "1": [
+      -0.042696442602215515,
+      -0.09852734036267113
+    ],
+    "2": [
+      0.13028276833030034,
+      0.02030063425332732
+    ]
+  },
+  "trained_at": "2026-12-29T15:19:29.567980+00:00"
+}
