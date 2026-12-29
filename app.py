@@ -564,25 +564,33 @@ def render_training_tab(version_key: str) -> None:
         bt_min_size = st.number_input("min_topic_size", min_value=2, max_value=50, value=5)
 
         if st.button("🏋️ Latih & Simpan BERTopic", type="primary", width="stretch"):
-            with st.spinner("Melatih model BERTopic..."):
-                raw_docs = df_train[bt_col].fillna("").astype(str).tolist()
-                docs = raw_docs if bt_already_prep else preprocess_batch(raw_docs, scenario=bt_scen)
-                embedder = get_cached_embedder(DEFAULT_EMBEDDING_MODEL)
-                bundle = train_bertopic(
-                    docs,
-                    nr_topics=int(bt_nr_topics),
-                    min_topic_size=int(bt_min_size),
-                    scenario=bt_scen,
-                    embedder=embedder,
-                    compute_coherence=True,
+            try:
+                import bertopic  # noqa: F401
+            except ImportError:
+                st.warning(
+                    "Training BERTopic membutuhkan paket lokal (`requirements-train.txt`). "
+                    "Jalankan `python train_models.py` di laptop lokal lalu push folder `models/` ke GitHub."
                 )
-                save_bertopic_bundle(bundle, bt_dir)
-                clear_model_caches()
-            st.success(
-                f"Model BERTopic tersimpan! Topics={bundle['metadata']['num_topics']}, "
-                f"Coherence={fmt_metric(bundle['metadata']['coherence'])}"
-            )
-            st.rerun()
+            else:
+                with st.spinner("Melatih model BERTopic..."):
+                    raw_docs = df_train[bt_col].fillna("").astype(str).tolist()
+                    docs = raw_docs if bt_already_prep else preprocess_batch(raw_docs, scenario=bt_scen)
+                    embedder = get_cached_embedder(DEFAULT_EMBEDDING_MODEL)
+                    bundle = train_bertopic(
+                        docs,
+                        nr_topics=int(bt_nr_topics),
+                        min_topic_size=int(bt_min_size),
+                        scenario=bt_scen,
+                        embedder=embedder,
+                        compute_coherence=True,
+                    )
+                    save_bertopic_bundle(bundle, bt_dir)
+                    clear_model_caches()
+                st.success(
+                    f"Model BERTopic tersimpan! Topics={bundle['metadata']['num_topics']}, "
+                    f"Coherence={fmt_metric(bundle['metadata']['coherence'])}"
+                )
+                st.rerun()
 
 
 def main() -> None:
